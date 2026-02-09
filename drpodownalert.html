@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <select>
+        <option selected disabled>Select</option>
+        <option>SDB</option>
+        <option>SC</option>
+        <option>CD</option>
+        <option>MAD</option>
+        <option>IML</option>
+    </select>
+
+    <script>
+        let sel = document.querySelector("select");
+        sel.addEventListener("change",function(){
+            alert("option changed");
+        })
+    </script>
+</body>
+</html>

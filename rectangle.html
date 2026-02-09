@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rectangle Class</title>
+</head>
+<body>
+
+<script>
+    class Rectangle {
+        constructor(length, breadth) {
+            this.length = length;
+            this.breadth = breadth;
+        }
+
+        area() {
+            return this.length*this.breadth;
+        }
+
+        perimeter() {
+            return 2*(this.length + this.breadth);
+        }
+    }
+
+    let r1 = new Rectangle(10, 5);
+    document.write("Area: " + r1.area() + "<br>");
+    document.write("Perimeter: " + r1.perimeter());
+</script>
+
+</body>
+</html>

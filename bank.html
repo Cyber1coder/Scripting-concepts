@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Class</title>
+</head>
+<body>
+
+<script>
+    class Bank {
+        constructor(name, balance) {
+            this.name = name;
+            this.balance = balance;
+        }
+        showBalance() {
+            document.write(`Account Holder: ${this.name}<br>`);
+            document.write(`Balance: ₹${this.balance}<br><br>`);
+        }
+        deposit(amount) {
+            this.balance += amount;
+            document.write(`Deposited ₹${amount}<br>`);
+            this.showBalance();
+        }
+        withdraw(amount) {
+            if (amount<=this.balance) {
+                this.balance -= amount;
+                document.write(`Withdrawn ₹${amount}`);
+            } else {
+                document.write("Insufficient balance");
+            }
+            this.showBalance();
+        }
+    }
+
+    let account = new Bank("Revati", 1000);
+    account.showBalance();
+    account.deposit(500);
+    account.withdraw(300);
+</script>
+</body>
+</html>
