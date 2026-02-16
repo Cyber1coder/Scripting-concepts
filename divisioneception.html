@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Division Exception</title>
+</head>
+<body>
+
+<h2>Division Program</h2>
+
+<input type="number" id="num1" placeholder="Enter numerator">
+<input type="number" id="num2" placeholder="Enter denominator">
+<button onclick="divide()">Divide</button>
+
+<p id="result"></p>
+
+<script>
+function divide() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+
+    try {
+        if (b === 0) {
+            throw "Denominator cannot be zero";
+        }
+        document.getElementById("result").innerHTML = "Result: " + (a / b);
+    } catch (error) {
+        document.getElementById("result").innerHTML = "Error: " + error;
+    } finally {
+        console.log("Division attempted");
+    }
+}
+</script>
+
+</body>
+</html>

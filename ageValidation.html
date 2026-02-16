@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Age Validation</title>
+</head>
+<body>
+
+<h2>Age Check</h2>
+
+<input type="number" id="age" placeholder="Enter age">
+<button onclick="checkAge()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function checkAge() {
+    let age = Number(document.getElementById("age").value);
+
+    try {
+        if (age < 18) {
+            throw "Age must be 18 or above";
+        }
+        document.getElementById("result").innerHTML = "Eligible";
+    } catch (error) {
+        document.getElementById("result").innerHTML = "Error: " + error;
+    }
+}
+</script>
+
+</body>
+</html>
